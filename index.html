@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anjana S Nair | Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:#f7f4ef;color:#1d1d1b;line-height:1.6}
+a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 8vw;font-family:Arial,sans-serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{text-decoration:none}
+nav a:hover{color:#b5532f}
+header{padding:12vh 8vw 10vh}
+header p.kicker{font-family:Arial,sans-serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#b5532f;margin-bottom:18px}
+header h1{font-size:clamp(40px,7vw,88px);font-weight:normal;line-height:1.05;max-width:14ch}
+header p.lead{font-size:20px;max-width:46ch;margin-top:28px;color:#4a4a46}
+section{padding:10vh 8vw;border-top:1px solid #dcd6cc}
+h2{font-family:Arial,sans-serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#b5532f;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:40px}
+.card .img{aspect-ratio:4/3;background:#e6e0d5;display:flex;align-items:center;justify-content:center;color:#9a9388;font-family:Arial,sans-serif;font-size:13px;margin-bottom:16px;overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:22px;font-weight:normal}
+.card p{color:#4a4a46;font-size:16px}
+.card span{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#9a9388}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:48px}
+.about p{font-size:19px;max-width:60ch;margin-bottom:16px}
+.contact a{display:inline-block;font-size:clamp(24px,4vw,44px);text-decoration:none;border-bottom:2px solid #b5532f}
+.links{margin-top:28px;display:flex;gap:24px;font-family:Arial,sans-serif;font-size:14px}
+.links a{font-size:14px;border:none}
+footer{padding:32px 8vw;font-family:Arial,sans-serif;font-size:13px;color:#9a9388}
+@media(max-width:700px){.about{grid-template-columns:1fr}nav ul{gap:16px}}
+</style>
+</head>
+<body>
+<nav>
+<strong>Anjana S Nair</strong>
+<ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<header>
+<p class="kicker">Portfolio</p>
+<h1>Selected work by Anjana S Nair</h1>
+<p class="lead">A short line about what you do, for example: designer and developer making clear, thoughtful digital work.</p>
+</header>
+<section id="work">
+<h2>Selected work</h2>
+<div class="grid">
+<div class="card"><div class="img">Project image</div><span>2026 · Category</span><h3>Project one</h3><p>One or two lines about the brief, what you did and the result.</p></div>
+<div class="card"><div class="img">Project image</div><span>2026 · Category</span><h3>Project two</h3><p>One or two lines about the brief, what you did and the result.</p></div>
+<div class="card"><div class="img">Project image</div><span>2025 · Category</span><h3>Project three</h3><p>One or two lines about the brief, what you did and the result.</p></div>
+<div class="card"><div class="img">Project image</div><span>2025 · Category</span><h3>Project four</h3><p>One or two lines about the brief, what you did and the result.</p></div>
+</div>
+</section>
+<section id="about">
+<h2>About</h2>
+<div class="about">
+<div></div>
+<div>
+<p>Write two or three sentences about yourself here: what you do, what you care about and where you are based.</p>
+<p>Add your skills, tools or experience in a second short paragraph.</p>
+</div>
+</div>
+</section>
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<a href="mailto:you@example.com">you@example.com</a>
+<div class="links"><a href="#">LinkedIn</a><a href="https://github.com/anjanasnair-hash">GitHub</a><a href="#">Instagram</a></div>
+</section>
+<footer>© 2026 Anjana S Nair</footer>
+</body>
+</html>
