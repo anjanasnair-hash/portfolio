@@ -69,6 +69,56 @@ h2{font-family:Arial,sans-serif;font-size:13px;letter-spacing:.15em;text-transfo
 .links{margin-top:28px;display:flex;gap:24px;font-family:Arial,sans-serif;font-size:14px;flex-wrap:wrap}
 footer{padding:32px 8vw;font-family:Arial,sans-serif;font-size:13px;color:#9a9388;border-top:1px solid #dcd6cc}
 @media(max-width:760px){.job,.skills,.edu,.about{grid-template-columns:1fr;gap:12px}nav{flex-direction:column;gap:10px}nav ul{gap:16px}.stat+.stat{border-left:none;border-top:1px solid #dcd6cc}}
+/* ---- Colour theme ---- */
+:root{--coral:#e4572e;--teal:#14998c;--indigo:#3d5a98;--mustard:#e9a23b;--plum:#8c4f8c;--ink:#1f2a44}
+body{background:#fbf6ee}
+nav{background:rgba(251,246,238,.92)}
+nav strong{color:var(--coral)}
+nav a:hover{color:var(--teal)}
+header{background:radial-gradient(circle at 88% 18%,#ffd3bf 0,rgba(255,211,191,0) 38%),radial-gradient(circle at 72% 88%,#c6ece6 0,rgba(198,236,230,0) 34%),radial-gradient(circle at 8% 100%,#e6ddf6 0,rgba(230,221,246,0) 30%),#fbf6ee}
+header .kicker{color:var(--teal)}
+header h1{background:linear-gradient(90deg,var(--coral),var(--plum) 55%,var(--indigo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn.primary{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.stats{background:#fff;border-color:#eadfce}
+.stat:nth-child(1) b{color:var(--coral)}
+.stat:nth-child(2) b{color:var(--teal)}
+.stat:nth-child(3) b{color:var(--indigo)}
+.stat:nth-child(4) b{color:var(--mustard)}
+section{border-top:none}
+#experience{background:#fbf6ee}
+#experience h2{color:var(--coral)}
+.job .when .now{background:var(--teal)}
+.job li::marker{color:var(--coral)}
+.sub{background:#fff;padding:32px;border-left:4px solid var(--mustard)}
+.sub h4{color:var(--mustard)}
+.card .img{background:linear-gradient(135deg,#ffe1d3,#fdf0d5)}
+.card:nth-child(2) .img{background:linear-gradient(135deg,#d3f0eb,#e3e9f7)}
+.card:nth-child(3) .img{background:linear-gradient(135deg,#ece2f6,#ffe1d3)}
+.card .tag{color:var(--teal)}
+#freelance{background:#fde9df}
+#freelance h2{color:var(--plum)}
+.free .box{background:#fff;border-top:4px solid var(--coral)}
+.free .box:nth-child(2){border-top-color:var(--plum)}
+#skills{background:#e3f4f1}
+#skills h2{color:var(--teal)}
+.chips span{border:none;background:#fff;color:var(--ink)}
+.skills:nth-of-type(1) .chips span:nth-child(4n+1){background:#ffe1d3}
+.skills:nth-of-type(1) .chips span:nth-child(4n+2){background:#fdf0d5}
+.skills:nth-of-type(1) .chips span:nth-child(4n+3){background:#ece2f6}
+.skills:nth-of-type(1) .chips span:nth-child(4n+4){background:#dbe4f7}
+.skills:nth-of-type(3) .chips span{background:var(--teal);color:#fff}
+#education{background:#ece8f6}
+#education h2{color:var(--indigo)}
+.edu{border-color:#d8d0ea}
+#about{background:#fdf3dc}
+#about h2{color:var(--mustard)}
+#contact{background:var(--ink);color:#fbf6ee}
+#contact h2{color:var(--mustard)}
+.contact .big{border-bottom-color:var(--coral)}
+.contact .big:hover{color:var(--mustard)}
+.links a:hover{color:var(--mustard)}
+footer{background:#161e33;color:#9aa3b8;border-top:none}
 </style>
 </head>
 <body>
