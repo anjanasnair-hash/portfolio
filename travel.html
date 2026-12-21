@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel &amp; Events | Anjana S Nair</title>
+<meta name="description" content="Events and conferences Anjana S Nair has travelled to as a Product Marketer and Enterprise AI Evangelist at Zoho.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:#f7f4ef;color:#1d1d1b;line-height:1.6}
+a{color:inherit}
+.sans{font-family:'Plus Jakarta Sans',sans-serif}
+nav{position:sticky;top:0;z-index:10;background:rgba(247,244,239,.94);backdrop-filter:blur(6px);display:flex;justify-content:space-between;align-items:center;padding:20px 8vw;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid #e4ded3}
+nav ul{display:flex;gap:26px;list-style:none;flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{color:#b5532f}
+header{padding:14vh 8vw 10vh}
+.kicker{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#b5532f;margin-bottom:18px}
+header h1{font-size:clamp(44px,7.5vw,96px);font-weight:normal;line-height:1.02}
+header .role{font-size:clamp(20px,2.4vw,28px);margin-top:18px;color:#4a4a46}
+header .lead{font-size:19px;max-width:58ch;margin-top:28px;color:#4a4a46}
+header .meta{margin-top:28px;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;color:#6b665e}
+.btns{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;text-decoration:none;padding:12px 22px;border:1px solid #1d1d1b}
+.btn.primary{background:#1d1d1b;color:#f7f4ef}
+.btn:hover{background:#b5532f;border-color:#b5532f;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;border-top:1px solid #dcd6cc;border-bottom:1px solid #dcd6cc}
+.stat{padding:36px 8vw 36px 0;padding-left:8vw}
+.stat+.stat{border-left:1px solid #dcd6cc}
+.stat b{display:block;font-size:44px;font-weight:normal;color:#b5532f;line-height:1}
+.stat span{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;color:#6b665e}
+section{padding:12vh 8vw;border-top:1px solid #dcd6cc}
+section:first-of-type{border-top:none}
+h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:#b5532f;margin-bottom:44px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:36px 0;border-top:1px solid #e4ded3}
+.job:first-of-type{border-top:none;padding-top:0}
+.job .when{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;color:#6b665e;letter-spacing:.04em}
+.job .when .now{display:inline-block;margin-top:8px;background:#b5532f;color:#fff;font-size:11px;padding:3px 8px;letter-spacing:.1em;text-transform:uppercase}
+.job h3{font-size:28px;font-weight:normal;line-height:1.2}
+.job .co{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;color:#6b665e;margin:6px 0 18px}
+.job ul{padding-left:18px}
+.job li{margin-bottom:8px;max-width:70ch}
+.sub{margin-top:44px}
+.sub h4{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:8px}
+.sub p.note{color:#6b665e;margin-bottom:24px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:32px}
+.card .img{aspect-ratio:4/3;background:#e6e0d5;display:flex;align-items:center;justify-content:center;color:#9a9388;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;margin-bottom:14px;overflow:hidden}
+.card .img img{width:100%;height:100%;object-fit:cover}
+.card .tag{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#9a9388}
+.card h5{font-size:21px;font-weight:normal;margin:2px 0 4px}
+.card p{color:#4a4a46;font-size:16px}
+.free{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px}
+.free .box{background:#efe9df;padding:32px}
+.free h3{font-size:26px;font-weight:normal}
+.free .co{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;color:#6b665e;margin:6px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;border:1px solid #cfc8bc;padding:8px 14px;background:#fbf9f5}
+.skills{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-bottom:40px}
+.skills h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;font-weight:bold}
+.edu{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:22px 0;border-top:1px solid #e4ded3}
+.edu:first-of-type{border-top:none;padding-top:0}
+.edu .when{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;color:#6b665e}
+.edu h3{font-size:22px;font-weight:normal}
+.edu p{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;color:#6b665e}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:48px}
+.about p{font-size:19px;max-width:60ch;margin-bottom:16px}
+.contact .big{display:inline-block;font-size:clamp(24px,4vw,44px);text-decoration:none;border-bottom:2px solid #b5532f;word-break:break-word}
+.links{margin-top:28px;display:flex;gap:24px;font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;flex-wrap:wrap}
+footer{padding:32px 8vw;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;color:#9a9388;border-top:1px solid #dcd6cc}
+@media(max-width:760px){.job,.skills,.edu,.about{grid-template-columns:1fr;gap:12px}nav{flex-direction:column;gap:10px}nav ul{gap:16px}.stat+.stat{border-left:none;border-top:1px solid #dcd6cc}}
+/* ---- Colour theme ---- */
+:root{--coral:#e4572e;--teal:#14998c;--indigo:#3d5a98;--mustard:#e9a23b;--plum:#8c4f8c;--ink:#1f2a44}
+body{background:#fbf6ee}
+nav{background:rgba(251,246,238,.92)}
+nav strong{color:var(--coral)}
+nav a:hover{color:var(--teal)}
+header{background:radial-gradient(circle at 88% 18%,#ffd3bf 0,rgba(255,211,191,0) 38%),radial-gradient(circle at 72% 88%,#c6ece6 0,rgba(198,236,230,0) 34%),radial-gradient(circle at 8% 100%,#e6ddf6 0,rgba(230,221,246,0) 30%),#fbf6ee}
+header .kicker{color:var(--teal)}
+header h1{background:linear-gradient(90deg,var(--coral),var(--plum) 55%,var(--indigo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn.primary{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.stats{background:#fff;border-color:#eadfce}
+.stat:nth-child(1) b{color:var(--coral)}
+.stat:nth-child(2) b{color:var(--teal)}
+.stat:nth-child(3) b{color:var(--indigo)}
+.stat:nth-child(4) b{color:var(--mustard)}
+section{border-top:none}
+#experience{background:#fbf6ee}
+#experience h2{color:var(--coral)}
+.job .when .now{background:var(--teal)}
+.job li::marker{color:var(--coral)}
+.sub{background:#fff;padding:32px;border-left:4px solid var(--mustard)}
+.sub h4{color:var(--mustard)}
+.card .img{background:linear-gradient(135deg,#ffe1d3,#fdf0d5)}
+.card:nth-child(2) .img{background:linear-gradient(135deg,#d3f0eb,#e3e9f7)}
+.card:nth-child(3) .img{background:linear-gradient(135deg,#ece2f6,#ffe1d3)}
+.card .tag{color:var(--teal)}
+#freelance{background:#fde9df}
+#freelance h2{color:var(--plum)}
+.free .box{background:#fff;border-top:4px solid var(--coral)}
+.free .box:nth-child(2){border-top-color:var(--plum)}
+#skills{background:#e3f4f1}
+#skills h2{color:var(--teal)}
+.chips span{border:none;background:#fff;color:var(--ink)}
+.skills:nth-of-type(1) .chips span:nth-child(4n+1){background:#ffe1d3}
+.skills:nth-of-type(1) .chips span:nth-child(4n+2){background:#fdf0d5}
+.skills:nth-of-type(1) .chips span:nth-child(4n+3){background:#ece2f6}
+.skills:nth-of-type(1) .chips span:nth-child(4n+4){background:#dbe4f7}
+.skills:nth-of-type(3) .chips span{background:var(--teal);color:#fff}
+#education{background:#ece8f6}
+#education h2{color:var(--indigo)}
+.edu{border-color:#d8d0ea}
+#about{background:#fdf3dc}
+#about h2{color:var(--mustard)}
+#contact{background:var(--ink);color:#fbf6ee}
+#contact h2{color:var(--mustard)}
+.contact .big{border-bottom-color:var(--coral)}
+.contact .big:hover{color:var(--mustard)}
+.links a:hover{color:var(--mustard)}
+footer{background:#161e33;color:#9aa3b8;border-top:none}
+/* ---- Fonts ---- */
+header h1,.job h3,.card h5,.free h3,.edu h3,.stat b,.contact .big{font-family:'Fraunces',Georgia,serif;font-weight:500;letter-spacing:-.01em}
+header h1{font-weight:600;letter-spacing:-.02em}
+header .role{font-family:'Fraunces',Georgia,serif;font-style:italic}
+nav strong{font-weight:700}
+body{font-size:16px}
+header .lead,.about p{font-size:18px}
+.job li{font-size:16px}
+/* ---- Travel event ---- */
+.event{display:grid;gap:28px}
+.gallery{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:16/9}
+.gallery a{display:block;overflow:hidden;border-radius:10px;background:#eee}
+.gallery a:first-child{grid-row:1/3}
+.gallery img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transition:transform .5s ease}
+.gallery a:hover img{transform:scale(1.04)}
+.event .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.event h5{font-family:'Fraunces',Georgia,serif;font-size:32px;font-weight:500;margin:4px 0 2px}
+.event .role-line{color:var(--coral);font-weight:600;font-size:14px;margin-bottom:16px}
+.event-text p{max-width:68ch;margin-bottom:12px}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto;aspect-ratio:auto}.gallery a:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:4/3}.gallery a{aspect-ratio:1}.sub{padding:20px}}
+/* ---- Travel page ---- */
+.page-head{padding:12vh 8vw 8vh}
+.page-head h1{font-size:clamp(40px,6vw,76px)}
+.back{display:inline-block;margin-bottom:28px;font-size:14px;text-decoration:none;color:var(--teal);font-weight:600}
+.back:hover{color:var(--coral)}
+nav a.active{color:var(--coral);font-weight:700}
+#trips{background:#fbf6ee}
+.trip{background:#fff;padding:36px;border-left:4px solid var(--mustard);margin-bottom:48px}
+.trip:nth-child(even){border-left-color:var(--teal)}
+@media(max-width:760px){.trip{padding:20px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html" style="text-decoration:none"><strong>Anjana S Nair</strong></a>
+<ul><li><a href="index.html#experience">Experience</a></li><li><a class="active" href="travel.html">Travel</a></li><li><a href="index.html#freelance">Freelance</a></li><li><a href="index.html#skills">Skills</a></li><li><a href="index.html#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<header class="page-head">
+<a class="back" href="index.html">← Back to home</a>
+<p class="kicker">Product Marketer &amp; Enterprise AI Evangelist at Zoho</p>
+<h1>Travel &amp; Events</h1>
+<p class="lead">Conferences, trade shows and customer events I have travelled to with Zoho. Each one is a chance to hear first-hand how businesses think about AI and enterprise software.</p>
+</header>
+
+<section id="trips">
+<h2>Recent trips</h2>
+<article class="event trip">
+<div class="gallery">
+<a href="images/A7_07627.jpg" target="_blank" rel="noopener"><img src="images/A7_07627.jpg" alt="Anjana in conversation with a visitor in the Zoho space at GITEX Global 2026" loading="lazy"></a>
+<a href="images/A7_07642.jpg" target="_blank" rel="noopener"><img src="images/A7_07642.jpg" alt="Anjana talking with visitors at the Zoho booth" loading="lazy"></a>
+<a href="images/A7_07865.jpg" target="_blank" rel="noopener"><img src="images/A7_07865.jpg" alt="Anjana discussing AI adoption with a visitor at GITEX Global" loading="lazy"></a>
+</div>
+<div class="event-text">
+<span class="tag">Dubai, UAE · 8–11 December 2026</span>
+<h5>GITEX Global 2026</h5>
+<p class="role-line">Zoho booth team · Enterprise AI</p>
+<p>I attended GITEX Global as part of the Zoho team, helping run our booth and meeting visitors from many different industries.</p>
+<p>What I enjoyed most was hearing directly from businesses about their challenges, how they are approaching AI adoption, and what they expect from AI-powered business applications. Those conversations gave me a fresh perspective on the gap between what we build and what customers actually need.</p>
+<p>I also explored other technology booths to see how companies are approaching AI agents, enterprise automation and AI in everyday business workflows, and how they communicate the value of their AI offerings to customers.</p>
+<p>A few days of learning, meeting new people and getting a closer look at the evolving AI landscape. An experience to remember.</p>
+</div>
+</article>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<a class="big" href="mailto:anjanasnair084@gmail.com">anjanasnair084@gmail.com</a>
+<div class="links"><a href="https://www.linkedin.com/in/anjana-snair" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/anjanasnair-hash" target="_blank" rel="noopener">GitHub</a></div>
+</section>
+
+<footer>© 2026 Anjana S Nair · Chennai, India</footer>
+</body>
+</html>
