@@ -130,6 +130,18 @@ nav strong{font-weight:700}
 body{font-size:16px}
 header .lead,.about p{font-size:18px}
 .job li{font-size:16px}
+/* ---- Travel event ---- */
+.event{display:grid;gap:28px}
+.gallery{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:16/9}
+.gallery a{display:block;overflow:hidden;border-radius:10px;background:#eee}
+.gallery a:first-child{grid-row:1/3}
+.gallery img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transition:transform .5s ease}
+.gallery a:hover img{transform:scale(1.04)}
+.event .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.event h5{font-family:'Fraunces',Georgia,serif;font-size:32px;font-weight:500;margin:4px 0 2px}
+.event .role-line{color:var(--coral);font-weight:600;font-size:14px;margin-bottom:16px}
+.event-text p{max-width:68ch;margin-bottom:12px}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto;aspect-ratio:auto}.gallery a:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:4/3}.gallery a{aspect-ratio:1}.sub{padding:20px}}
 </style>
 </head>
 <body>
@@ -172,12 +184,23 @@ header .lead,.about p{font-size:18px}
 
 <div class="sub" id="travel">
 <h4>Travel &amp; Events</h4>
-<p class="note">Events and customer visits I travelled to in this role.</p>
-<div class="grid">
-<div class="card"><div class="img">Event photo</div><span class="tag">City, Country · Month 2026</span><h5>Event name</h5><p>Your role, for example speaker, product demo or booth, and one line about it.</p></div>
-<div class="card"><div class="img">Event photo</div><span class="tag">City, Country · Month 2026</span><h5>Event name</h5><p>Your role, for example speaker, product demo or booth, and one line about it.</p></div>
-<div class="card"><div class="img">Event photo</div><span class="tag">City, Country · Month 2025</span><h5>Event name</h5><p>Your role, for example speaker, product demo or booth, and one line about it.</p></div>
+<p class="note">Events and conferences I travelled to in this role.</p>
+<article class="event">
+<div class="gallery">
+<a href="images/A7_07627.jpg" target="_blank" rel="noopener"><img src="images/A7_07627.jpg" alt="Anjana in conversation with a visitor in the Zoho space at GITEX Global 2026" loading="lazy"></a>
+<a href="images/A7_07642.jpg" target="_blank" rel="noopener"><img src="images/A7_07642.jpg" alt="Anjana talking with visitors at the Zoho booth" loading="lazy"></a>
+<a href="images/A7_07865.jpg" target="_blank" rel="noopener"><img src="images/A7_07865.jpg" alt="Anjana discussing AI adoption with a visitor at GITEX Global" loading="lazy"></a>
 </div>
+<div class="event-text">
+<span class="tag">Dubai, UAE · 8–11 December 2026</span>
+<h5>GITEX Global 2026</h5>
+<p class="role-line">Zoho booth team · Enterprise AI</p>
+<p>I attended GITEX Global as part of the Zoho team, helping run our booth and meeting visitors from many different industries.</p>
+<p>What I enjoyed most was hearing directly from businesses about their challenges, how they are approaching AI adoption, and what they expect from AI-powered business applications. Those conversations gave me a fresh perspective on the gap between what we build and what customers actually need.</p>
+<p>I also explored other technology booths to see how companies are approaching AI agents, enterprise automation and AI in everyday business workflows, and how they communicate the value of their AI offerings to customers.</p>
+<p>A few days of learning, meeting new people and getting a closer look at the evolving AI landscape. An experience to remember.</p>
+</div>
+</article>
 </div>
 </div>
 </div>
