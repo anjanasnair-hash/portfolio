@@ -142,12 +142,22 @@ header .lead,.about p{font-size:18px}
 .event .role-line{color:var(--coral);font-weight:600;font-size:14px;margin-bottom:16px}
 .event-text p{max-width:68ch;margin-bottom:12px}
 @media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto;aspect-ratio:auto}.gallery a:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:4/3}.gallery a{aspect-ratio:1}.sub{padding:20px}}
+/* ---- Travel teaser ---- */
+.teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;text-decoration:none;color:inherit}
+.teaser img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;border-radius:10px;transition:transform .4s}
+.teaser:hover img{transform:scale(1.02)}
+.teaser .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.teaser h5{font-family:'Fraunces',Georgia,serif;font-size:28px;font-weight:500;margin:4px 0 8px}
+.teaser p{color:#4a4a46;margin-bottom:16px}
+.teaser .more{display:inline-block;background:var(--coral);color:#fff;padding:10px 18px;font-size:14px;font-weight:600;border-radius:4px}
+.teaser:hover .more{background:var(--teal)}
+@media(max-width:760px){.teaser{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <nav>
 <strong>Anjana S Nair</strong>
-<ul><li><a href="#experience">Experience</a></li><li><a href="#travel">Travel</a></li><li><a href="#freelance">Freelance</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul><li><a href="#experience">Experience</a></li><li><a href="travel.html">Travel</a></li><li><a href="#freelance">Freelance</a></li><li><a href="#skills">Skills</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav>
 
 <header>
@@ -184,23 +194,16 @@ header .lead,.about p{font-size:18px}
 
 <div class="sub" id="travel">
 <h4>Travel &amp; Events</h4>
-<p class="note">Events and conferences I travelled to in this role.</p>
-<article class="event">
-<div class="gallery">
-<a href="images/A7_07627.jpg" target="_blank" rel="noopener"><img src="images/A7_07627.jpg" alt="Anjana in conversation with a visitor in the Zoho space at GITEX Global 2026" loading="lazy"></a>
-<a href="images/A7_07642.jpg" target="_blank" rel="noopener"><img src="images/A7_07642.jpg" alt="Anjana talking with visitors at the Zoho booth" loading="lazy"></a>
-<a href="images/A7_07865.jpg" target="_blank" rel="noopener"><img src="images/A7_07865.jpg" alt="Anjana discussing AI adoption with a visitor at GITEX Global" loading="lazy"></a>
-</div>
-<div class="event-text">
-<span class="tag">Dubai, UAE · 8–11 December 2026</span>
+<p class="note">This role takes me to industry events and conferences to meet customers and partners.</p>
+<a class="teaser" href="travel.html">
+<img src="images/A7_07627.jpg" alt="Anjana at GITEX Global 2026 in Dubai" loading="lazy">
+<div>
+<span class="tag">Latest · Dubai, UAE · December 2026</span>
 <h5>GITEX Global 2026</h5>
-<p class="role-line">Zoho booth team · Enterprise AI</p>
-<p>I attended GITEX Global as part of the Zoho team, helping run our booth and meeting visitors from many different industries.</p>
-<p>What I enjoyed most was hearing directly from businesses about their challenges, how they are approaching AI adoption, and what they expect from AI-powered business applications. Those conversations gave me a fresh perspective on the gap between what we build and what customers actually need.</p>
-<p>I also explored other technology booths to see how companies are approaching AI agents, enterprise automation and AI in everyday business workflows, and how they communicate the value of their AI offerings to customers.</p>
-<p>A few days of learning, meeting new people and getting a closer look at the evolving AI landscape. An experience to remember.</p>
+<p>Ran the Zoho booth and spoke with businesses about AI adoption and what they need from AI-powered applications.</p>
+<span class="more">See all travel &amp; events →</span>
 </div>
-</article>
+</a>
 </div>
 </div>
 </div>
