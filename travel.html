@@ -152,6 +152,12 @@ nav a.active{color:var(--coral);font-weight:700}
 .trip{background:#fff;padding:36px;border-left:4px solid var(--mustard);margin-bottom:48px}
 .trip:nth-child(even){border-left-color:var(--teal)}
 @media(max-width:760px){.trip{padding:20px}}
+/* ---- Single-photo trip ---- */
+.event.single{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:36px}
+.single-photo{display:block;overflow:hidden;border-radius:10px}
+.single-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 45%;display:block;transition:transform .5s}
+.single-photo:hover img{transform:scale(1.03)}
+@media(max-width:760px){.event.single{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -172,17 +178,28 @@ nav a.active{color:var(--coral);font-weight:700}
 <article class="event trip">
 <div class="gallery">
 <a href="images/A7_07627.jpg" target="_blank" rel="noopener"><img src="images/A7_07627.jpg" alt="Anjana in conversation with a visitor in the Zoho space at GITEX Global 2026" loading="lazy"></a>
-<a href="images/A7_07642.jpg" target="_blank" rel="noopener"><img src="images/A7_07642.jpg" alt="Anjana talking with visitors at the Zoho booth" loading="lazy"></a>
+<a href="images/A7_07642.jpg" target="_blank" rel="noopener"><img src="images/A7_07642.jpg" alt="Anjana talking with visitors in the Zoho space" loading="lazy"></a>
 <a href="images/A7_07865.jpg" target="_blank" rel="noopener"><img src="images/A7_07865.jpg" alt="Anjana discussing AI adoption with a visitor at GITEX Global" loading="lazy"></a>
 </div>
 <div class="event-text">
 <span class="tag">Dubai, UAE · 8–11 December 2026</span>
 <h5>GITEX Global 2026</h5>
-<p class="role-line">Zoho booth team · Enterprise AI</p>
-<p>I attended GITEX Global as part of the Zoho team, helping run our booth and meeting visitors from many different industries.</p>
+<p class="role-line">Zoho team · Enterprise AI</p>
+<p>I attended GITEX Global as part of the Zoho team, representing Zoho and meeting visitors from many different industries.</p>
 <p>What I enjoyed most was hearing directly from businesses about their challenges, how they are approaching AI adoption, and what they expect from AI-powered business applications. Those conversations gave me a fresh perspective on the gap between what we build and what customers actually need.</p>
-<p>I also explored other technology booths to see how companies are approaching AI agents, enterprise automation and AI in everyday business workflows, and how they communicate the value of their AI offerings to customers.</p>
+<p>I also explored the rest of the exhibition to see how companies are approaching AI agents, enterprise automation and AI in everyday business workflows, and how they communicate the value of their AI offerings to customers.</p>
 <p>A few days of learning, meeting new people and getting a closer look at the evolving AI landscape. An experience to remember.</p>
+</div>
+</article>
+<article class="event trip single">
+<a class="single-photo" href="images/IMG-20261006-WA0182%201.jpg" target="_blank" rel="noopener"><img src="images/IMG-20261006-WA0182%201.jpg" alt="Anjana at the ManageEngine stand at AI Everything Abu Dhabi 2026" loading="lazy"></a>
+<div class="event-text">
+<span class="tag">Abu Dhabi, UAE · 5–7 October 2026</span>
+<h5>AI Everything Abu Dhabi 2026</h5>
+<p class="role-line">ManageEngine team · Zoho Corporation</p>
+<p>I travelled to ADNEC Centre in Abu Dhabi for AI Everything 2026, one of the region's largest gatherings of AI leaders, government decision-makers, enterprises and startups. I was there with the ManageEngine team, showcasing our AI-driven IT management solutions.</p>
+<p>This year's conversations centred on sovereign AI, agentic systems, AI infrastructure and real-world applications. It was a strong reminder of how quickly organisations in the region are moving from experimenting with AI to putting it to work across their operations.</p>
+<p>Talking with IT leaders about the problems they want AI to solve, from automating service desks to securing and monitoring complex environments, gave me useful input for how we position and explain AI in enterprise IT.</p>
 </div>
 </article>
 </section>
