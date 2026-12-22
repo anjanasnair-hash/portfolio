@@ -107,6 +107,11 @@ a{color:inherit}
 .duo1{left:0;top:1%;width:86%;height:46%;transform:rotate(-2deg)}
 .duo2{right:0;bottom:4%;width:86%;height:46%;transform:rotate(2deg)}
 .duo1,.duo2{padding:2.5% 2.5% 8%}
+/* portrait + badges */
+.ind1{left:0;top:0;width:58%;height:62%;transform:rotate(-2deg);padding:2.5% 2.5% 9%}
+.ind2{right:0;bottom:3%;width:52%;height:33%;transform:rotate(3deg);padding:2.5% 2.5% 8%}
+.ind1 img{object-position:center 20%}
+.ind2 img{object-position:center 12%}
 /* postcards */
 .postpg{justify-content:center;align-items:center}
 .postcard{position:relative;background:#fffdf7;border:10px solid transparent;border-image:repeating-linear-gradient(45deg,var(--coral) 0 10px,#fff 10px 20px,var(--indigo) 20px 30px,#fff 30px 40px) 10;box-shadow:0 12px 28px rgba(31,42,68,.18)}
@@ -391,11 +396,34 @@ a{color:inherit}
 <span class="pg-no">16</span>
 </div>
 
+<!-- 17: Zoholics India text -->
+<div class="pg">
+<div class="stamp" style="--c:var(--teal);transform:rotate(11deg)">BENGA<br>LURU<small>14 JUL 2025</small></div>
+<span class="eyebrow">Trip 10 · Bengaluru, India</span>
+<h3 class="trip-title">Zoholics<br>India</h3>
+<p class="role">with the Zoho team</p>
+<div class="body">
+<p>Zoholics India 2025 brought Zoho customers, partners and teams together at the Sheraton Grand in Whitefield, Bengaluru.</p>
+<p>AI was a big part of the day, including a keynote from Sridhar Vembu, Zoho's co-founder and Chief Scientist. I got to meet him and take a photo together too.</p>
+</div>
+<p class="pull">home crowd, big smiles.</p>
+<span class="pg-no">17</span>
+</div>
+
+<!-- 18: Zoholics India photos -->
+<div class="pg">
+<div class="photos">
+<figure class="polaroid ind1"><span class="tape teal"></span><img src="images/1752947959615.jpeg" alt="Anjana with Sridhar Vembu, co-founder and Chief Scientist of Zoho, at Zoholics India 2025"><figcaption>with Sridhar Vembu ✦</figcaption></figure>
+<figure class="polaroid ind2"><span class="tape"></span><img src="images/1752947960307.jpeg" alt="Anjana's event badges for Zoholics India 2025, Zoho Inspire and Zoho Enterprise Summit"><figcaption>badge collection</figcaption></figure>
+</div>
+<span class="pg-no">18</span>
+</div>
+
 <!-- 5: stamps -->
 <div class="pg">
 <span class="eyebrow">Passport</span>
 <h3 class="trip-title">Stamps<br>collected</h3>
-<p class="role">9 events · 8 cities · 7 countries</p>
+<p class="role">10 events · 9 cities · 7 countries</p>
 <div class="stamps">
 <div class="stamp" style="--c:var(--coral)">DUBAI<small>GITEX · DEC 26</small></div>
 <div class="stamp" style="--c:var(--indigo);transform:rotate(-6deg)">ABU<br>DHABI<small>AI EVERYTHING · OCT 26</small></div>
@@ -406,9 +434,10 @@ a{color:inherit}
 <div class="stamp" style="--c:var(--mustard);transform:rotate(9deg)">BOGOTÁ<small>ZOHOLICS · DEC 25</small></div>
 <div class="stamp" style="--c:var(--indigo);transform:rotate(-7deg)">PARIS<small>ZOHOLICS · OCT 25</small></div>
 <div class="stamp" style="--c:var(--coral);transform:rotate(6deg)">MADRID<small>ZOHOLICS · OCT 25</small></div>
+<div class="stamp" style="--c:var(--teal);transform:rotate(-5deg)">BENGA<br>LURU<small>ZOHOLICS · JUL 25</small></div>
 <div class="stamp next">NEXT<br>STOP<small>COMING SOON</small></div>
 </div>
-<span class="pg-no">17</span>
+<span class="pg-no">19</span>
 </div>
 
 <!-- 6: end -->
@@ -417,7 +446,7 @@ a{color:inherit}
 <h3>Thanks for<br>flipping <em>through.</em></h3>
 <p style="font-size:clamp(13px,3.2cqw,15px);max-width:34ch">More pages get added after every trip. Want to talk about AI, product marketing or an event?</p>
 <div><a class="btn" href="index.html#contact">Say hello</a><a class="btn alt" href="index.html">Back to home</a></div>
-<span class="pg-no">18</span>
+<span class="pg-no">20</span>
 </div>
 
 <!-- 7: back cover -->
@@ -431,7 +460,7 @@ a{color:inherit}
 (function(){
   var pages = Array.prototype.slice.call(document.getElementById('pages').content.children);
   var book = document.getElementById('book'), strip = document.getElementById('strip');
-  var names = ['The cover','Dubai · GITEX','Abu Dhabi · AI Everything','Nairobi · AI Everything','New Delhi · AI Impact','Dubai · UserConf','Monterrey & Bogotá','Paris · Zoholics','Madrid · Zoholics','Stamps collected','The back cover'];
+  var names = ['The cover','Dubai · GITEX','Abu Dhabi · AI Everything','Nairobi · AI Everything','New Delhi · AI Impact','Dubai · UserConf','Monterrey & Bogotá','Paris · Zoholics','Madrid · Zoholics','Bengaluru · Zoholics','Stamps collected','The back cover'];
   var leaves = [], n = Math.ceil(pages.length / 2), cur = 0;
 
   function face(pg, side){ var f = document.createElement('div'); f.className = 'face ' + side; f.appendChild(pg.cloneNode(true)); return f; }
