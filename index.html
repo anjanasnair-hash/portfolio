@@ -37,9 +37,10 @@ img{display:block;max-width:100%}
 .name{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(58px,9.5vw,150px);line-height:.88;letter-spacing:-.04em;margin:6px 0 22px}
 .name em{font-style:italic;font-weight:400;color:var(--coral)}
 .tagline{font-family:'Fraunces',serif;font-size:clamp(22px,2.6vw,36px);line-height:1.2;max-width:20ch}
-.swap{position:relative;display:inline-block;color:var(--plum);font-style:italic;transition:opacity .35s,transform .35s}
-.swap::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;height:.32em;background:rgba(233,162,59,.45);z-index:-1;border-radius:4px}
-.swap.out{opacity:0;transform:translateY(-10px)}
+.lines{display:grid}
+.lines>span{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .4s,transform .4s,visibility .4s}
+.lines>span.on{opacity:1;visibility:visible;transform:none}
+.lines em{color:var(--plum);background:linear-gradient(transparent 64%,rgba(233,162,59,.45) 64%,rgba(233,162,59,.45) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hero p.sub{margin-top:22px;max-width:46ch;color:#4d4b46;font-size:17px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:14px 24px;border-radius:999px;transition:transform .2s,background .2s}
@@ -216,13 +217,17 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 <div>
 <span class="hello">hello, I'm</span>
 <h1 class="name">Anjana<br><em>S Nair</em></h1>
-<p class="tagline">I help <span class="swap" id="swap">enterprise AI</span> make sense to the people who buy it.</p>
+<p class="tagline lines" id="lines">
+<span class="on">I plan <em>go-to-market launches</em> from first brief to launch day.</span>
+<span>I connect <em>product, sales and marketing</em> around one message.</span>
+<span>I shape <em>product positioning</em> that sets us apart.</span>
+</p>
 <p class="sub">Product Marketer &amp; Enterprise AI Evangelist at Zoho. 4+ years turning complex products into clear positioning, launches and content that sales teams actually use.</p>
 <div class="cta"><a class="btn fill" href="#work">See my story ↓</a><a class="btn line" href="travel.html">Open my travel booklet</a></div>
 </div>
 <div class="photo-stack">
 <div class="polaroid"><span class="tape"></span><img src="images/A7_07627.jpg" alt="Anjana talking with a visitor at GITEX Global 2026 in Dubai"><span class="cap">GITEX, Dubai · 2026</span></div>
-<div class="sticker s1">OPEN TO<br>RELOCATION<br>✦</div>
+<div class="sticker s1">LET'S<br>TALK AI<br>✦</div>
 <div class="sticker s2">4+<small>years</small></div>
 </div>
 <span class="scroll-hint">scroll for the story ↓</span>
@@ -237,7 +242,6 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 <div class="wrap">
 <div class="head reveal"><span class="no">01</span><h2>By the <em>numbers</em></h2><span class="note">the short version →</span></div>
 <div class="bento">
-<div class="tile t1 reveal"><b>10+</b><span>enterprise products I work across at Zoho, with product, engineering and sales teams</span></div>
 <div class="tile t2 reveal"><b>4+</b><span>years in enterprise software &amp; marketing</span></div>
 <div class="tile t3 reveal"><b>−22%</b><span>cost per lead, ManageEngine China</span></div>
 <div class="tile t4 reveal"><b>+18%</b><span>conversion rate from A/B testing</span></div>
@@ -257,7 +261,7 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 <h3>Product Marketer, Enterprise AI Evangelist</h3>
 <p class="co">Zoho Corporation</p>
 <ul>
-<li>Work with product, engineering, marketing and business teams across <span class="hl">10+ enterprise products</span> to align on features, roadmaps and use cases.</li>
+<li>Work with product, engineering, marketing and business teams to align on features, roadmaps and use cases.</li>
 <li>Turn customer and market insights into requirements, product positioning and priorities.</li>
 <li>Support launches and go-to-market with targeted messaging, enablement content and sales-ready collateral.</li>
 <li>Explain complex AI capabilities through presentations, documentation and customer-facing material.</li>
@@ -375,12 +379,12 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 </div>
 </section>
 
-<footer><span>© 2026 Anjana S Nair · Chennai, India</span><span>Open to relocation ✦</span></footer>
+<footer><span>© 2026 Anjana S Nair · Chennai, India</span><span>See you at the next event ✦</span></footer>
 
 <script>
 (function(){
-  var words = ['enterprise AI','complex products','new launches','the numbers'], i = 0, el = document.getElementById('swap');
-  setInterval(function(){ el.classList.add('out'); setTimeout(function(){ i = (i + 1) % words.length; el.textContent = words[i]; el.classList.remove('out'); }, 350); }, 2600);
+  var lines = document.getElementById('lines').children, i = 0;
+  setInterval(function(){ lines[i].classList.remove('on'); i = (i + 1) % lines.length; lines[i].classList.add('on'); }, 3600);
   var els = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12});
