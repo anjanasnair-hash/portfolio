@@ -137,6 +137,37 @@ section{padding:120px 0}
 .mini-book:hover .pa{transform:rotate(18deg) translate(20px,-10px)}
 .mini-book:hover .pb{transform:rotate(-16deg) translate(-20px,10px)}
 
+/* globe */
+.road-grid{grid-template-areas:"say ball" "list ball";gap:26px 6vw;align-items:start}
+.r-say{grid-area:say}.r-list{grid-area:list}.r-ball{grid-area:ball;align-self:center;min-width:0}
+.r-ball canvas{display:block;width:100%;max-width:540px;aspect-ratio:1/1.1;margin:0 auto;touch-action:pan-y;cursor:grab;border-radius:24px;-webkit-user-select:none;user-select:none}
+.road .r-ctl{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:center;margin:12px 0 34px}
+.road .r-ctl p{font-size:14px}.r-ctl b{font-family:'Fraunces',serif;font-size:19px;color:#f3d9a4;font-variant-numeric:tabular-nums}
+.road button{font-family:inherit;cursor:pointer}
+.r-ctl button{border:0;background:var(--coral);color:#fff;font-weight:700;font-size:14px;padding:12px 20px;border-radius:999px;min-width:138px}
+.r-ctl button:hover{background:var(--mustard);color:var(--ink)}
+.road button:focus-visible,.road canvas:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.r-tag{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center;max-width:500px;margin:0 auto;background:var(--paper);color:var(--ink);border-radius:10px;padding:18px 20px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.r-tag .g-pic{height:150px;background:#fff;padding:7px 7px 20px;margin:-34px 0 -6px -8px;transform:rotate(-4deg);box-shadow:0 10px 24px rgba(31,42,68,.3)}
+.r-tag .g-pic img{width:100%;height:100%;object-fit:cover}
+.r-tag .g-post{display:flex;flex-direction:column;justify-content:center;padding:8px 10px;background:#fffdf7;border:7px solid transparent;border-image:repeating-linear-gradient(45deg,var(--coral) 0 7px,#fff 7px 14px,var(--indigo) 14px 21px,#fff 21px 28px) 7}
+.g-post .pc-hi{font-family:'Caveat',cursive;font-size:19px;line-height:1;color:var(--teal)}
+.g-post .pc-city{font-family:'Fraunces',serif;font-weight:800;font-size:23px;line-height:1.15;letter-spacing:-.02em}
+.r-tag h3{font-family:'Fraunces',serif;font-size:26px;line-height:1.1}.r-tag h3 small{font-size:16px;font-weight:400;color:#6b665e}
+.road .r-tag p{color:var(--ink);font-size:14px;line-height:1.4}
+.road .r-tag .r-ev{font-family:'Caveat',cursive;font-size:22px;line-height:1.15;color:#c8431d}
+.r-tag button{border:0;background:none;padding:8px 0 2px;color:var(--ink);font-weight:700;font-size:14px;text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:4px}
+.road .trips{margin:0 0 28px;gap:2px}
+.trips button{display:grid;grid-template-columns:92px auto 1fr;gap:4px 12px;align-items:center;width:100%;text-align:left;background:none;border:0;color:#f8f1e4;font-size:16px;padding:6px 10px;margin-left:-10px;border-radius:8px}
+.trips li:has(button){display:block}
+.trips button i{display:none}
+.trips button small{order:-1;font-family:'Caveat',cursive;font-size:24px;line-height:1.2;color:var(--mustard);white-space:nowrap}
+.trips button em{font-style:normal;font-weight:400;font-size:14px;color:#cfd3de}
+.trips button:hover{background:rgba(255,255,255,.08)}
+.trips [aria-pressed=true]{background:rgba(233,162,59,.2)}
+@media(max-width:900px){.road-grid{grid-template-areas:"say" "ball" "list";grid-template-columns:minmax(0,1fr)}.r-list{margin-top:14px}}
+@media(max-width:480px){.r-tag{grid-template-columns:112px minmax(0,1fr);gap:14px;padding:16px 14px}.r-tag .g-pic{height:130px}.g-post .pc-city{font-size:17px}.trips button{grid-template-columns:84px 1fr;gap:0 10px}.trips button em{grid-column:2}}
+
 /* toolbox */
 .stickers{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px}
 .stk{font-weight:700;font-size:16px;padding:12px 20px;border-radius:999px;box-shadow:0 4px 0 rgba(31,42,68,.18);transition:transform .2s}
@@ -168,7 +199,7 @@ section{padding:120px 0}
 .about-cols{display:grid;grid-template-columns:1fr 1fr;gap:5vw;margin-top:44px;font-size:18px;color:#3d4a50}
 
 /* contact */
-.contact{background:var(--ink);color:#f8f1e4;text-align:center;position:relative;overflow:hidden;padding:140px 0}
+.contact{background:var(--ink);color:#f8f1e4;text-align:center;position:relative;overflow:hidden;padding:100px 0}
 .contact .blob{opacity:.35}
 .contact .hand{font-size:30px;color:var(--mustard)}
 .contact h2{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(46px,8vw,120px);line-height:.92;letter-spacing:-.04em;margin:10px 0 34px;position:relative}
@@ -309,10 +340,12 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 <section class="road" id="travel">
 <div class="blob" style="width:380px;height:380px;background:var(--plum);top:-100px;right:-80px;opacity:.35"></div>
 <div class="wrap road-grid">
-<div class="reveal">
+<div class="r-say reveal">
 <div class="head" style="margin-bottom:24px"><span class="no">03</span><h2>On the <em>road</em></h2></div>
-<p>Part of my job is getting out of the office and into the conversations: 10 events in 7 countries where I hear first-hand how businesses think about AI.</p>
-<ul class="trips">
+<p>Part of my job is getting out of the office and into the conversations: 10 events in 7 countries where I hear first-hand how businesses think about AI. Pick a trip, or give the globe a spin.</p>
+</div>
+<div class="r-list reveal">
+<ul class="trips" id="rail" data-order="newest">
 <li><i>Dec 2026</i> GITEX Global · Dubai</li>
 <li><i>Oct 2026</i> AI Everything · Abu Dhabi</li>
 <li><i>May 2026</i> AI Everything · Nairobi</li>
@@ -324,11 +357,20 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 </ul>
 <a class="btn fill" href="travel.html">Flip through the booklet →</a>
 </div>
-<a class="mini-book reveal" href="travel.html" aria-label="Open the travel booklet">
-<div class="pic pa"><img src="images/A7_07642.jpg" alt=""></div>
-<div class="pic pb"><img src="images/IMG-20261006-WA0182%201.jpg" alt="" style="object-position:center 60%"></div>
-<div class="cov"><small>VOL. 01 · 2026</small><b>Field Notes<em>travel &amp; events</em></b><span>open me →</span></div>
-</a>
+<div class="r-ball reveal" id="globe-map">
+<canvas id="globe" data-theme="dark" tabindex="0" role="img" aria-label="Globe with a pin for each city visited, joined by a thread. Use the arrow keys to turn it, or the list of trips to choose a city."></canvas>
+<div class="r-ctl"><button type="button" id="fly">Fly the route</button><p><b><span id="km">0</span> km</b> of thread, stop to stop</p></div>
+<div class="r-tag" id="tag">
+<div class="g-pic" id="tpic"></div>
+<div aria-live="polite">
+<h3><span id="tcity"></span> <small id="tcountry"></small></h3>
+<p class="r-ev" id="tevent"></p>
+<p id="tdate"></p>
+<p>Time there now: <b id="tm"></b></p>
+<button type="button" id="tread">Read it in the booklet →</button>
+</div>
+</div>
+</div>
 </div>
 </section>
 
@@ -368,12 +410,10 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
 </div>
 </section>
 
-<section class="contact" id="contact">
+<section class="contact" id="contact" aria-label="Contact">
 <div class="blob" style="width:420px;height:420px;background:var(--coral);top:-120px;left:-100px"></div>
 <div class="blob" style="width:380px;height:380px;background:var(--teal);bottom:-140px;right:-60px"></div>
 <div class="wrap">
-<span class="hand">got a product to launch?</span>
-<h2>Let's make it<br><em>make sense.</em></h2>
 <a class="mail" href="mailto:anjanasnair084@gmail.com">anjanasnair084@gmail.com</a>
 <div class="socials"><a href="https://www.linkedin.com/in/anjana-snair" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/anjanasnair-hash" target="_blank" rel="noopener">GitHub ↗</a></div>
 </div>
@@ -392,5 +432,7 @@ footer{background:#161e33;color:#8d96ab;font-size:13px;padding:24px 5vw;display:
   } else { els.forEach(function(e){ e.classList.add('in'); }); }
 })();
 </script>
+<!-- the globe and its list of trips live in globe.js -->
+<script src="globe.js" defer></script>
 </body>
 </html>
