@@ -144,20 +144,23 @@ a{color:inherit}
 /* mobile: swipeable pages */
 .strip{display:none}
 @media(max-width:820px){
- .stage,.controls,.tip{display:none}
- .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:10px 7vw 30px;-webkit-overflow-scrolling:touch}
- .strip .face{position:relative;flex:none;width:86vw;height:auto;scroll-snap-align:start;transform:none;border-radius:8px}
- .strip .pg{min-height:min(128vw,640px);height:auto}
- .strip .body{overflow:visible}
- .strip{align-items:flex-start}
- .strip .face .pg::after{display:none}
+ .stage,.tip{display:none}
+ .strip{display:grid;width:min(90vw,520px);margin:0 auto;padding:12px 0 6px;perspective:1800px;touch-action:pan-y;cursor:pointer;-webkit-tap-highlight-color:transparent}
+ .strip .face{position:relative;inset:auto;grid-area:1/1;min-width:0;border-radius:4px 10px 10px 4px;transform-origin:left center;transition:transform .8s cubic-bezier(.645,.045,.355,1),visibility 0s}
+ .strip .face.turned{transform:rotateY(-180deg);visibility:hidden;pointer-events:none;transition:transform .8s cubic-bezier(.645,.045,.355,1),visibility 0s .8s}
+ .strip .face.far{visibility:hidden}
+ .strip .pg{min-height:min(128vw,640px);height:100%}
+ .strip .body{overflow:visible;flex:1 0 auto}
  .strip .pg-no{right:7%;left:auto}
- .swipe{text-align:center;font-family:'Caveat',cursive;font-size:22px;color:var(--coral);padding-bottom:30px}
+ .controls{gap:10px;padding:14px 0 4px}
+ .controls button{padding:12px 16px}
+ .where{min-width:92px;font-size:22px}
+ .swipe{text-align:center;font-family:'Caveat',cursive;font-size:22px;color:var(--coral);padding-bottom:34px}
  .nav a{padding:8px 10px;font-size:12px}
 }
 @media(min-width:821px){.swipe{display:none}}
 @media(max-width:820px){.desk-only{display:none}}
-@media(prefers-reduced-motion:reduce){.leaf,.book{transition:none}}
+@media(prefers-reduced-motion:reduce){.leaf,.book,.strip .face,.strip .face.turned{transition:none}}
 </style>
 </head>
 <body>
@@ -177,6 +180,7 @@ a{color:inherit}
 </header>
 
 <div class="stage"><div class="book-wrap"><div class="book at-start" id="book"></div></div></div>
+<div class="strip" id="strip"></div>
 <div class="controls">
 <button id="prev" aria-label="Previous page">← Back</button>
 <span class="where" id="where">The cover</span>
@@ -184,8 +188,7 @@ a{color:inherit}
 </div>
 <p class="tip">Tip: click a right-hand page to turn forward, a left-hand page to go back.</p>
 
-<div class="strip" id="strip"></div>
-<p class="swipe">swipe to turn the pages →</p>
+<p class="swipe">tap or swipe to turn the pages →</p>
 
 <template id="pages">
 <!-- 0: cover -->
@@ -477,10 +480,35 @@ a{color:inherit}
   }
   pages.forEach(function(p){ strip.appendChild(face(p, 'front')); });
 
+  /* phones: one page at a time */
+  var small = window.matchMedia('(max-width:820px)'), sheets = Array.prototype.slice.call(strip.children), at = 0;
+  function showSheets(){
+    sheets.forEach(function(f, i){ f.style.zIndex = sheets.length - i; f.classList.toggle('turned', i < at); f.classList.toggle('far', i > at + 1); });
+  }
+  function goSmall(dir){ at = Math.max(0, Math.min(sheets.length - 1, at + dir)); showSheets(); update(); }
+  var sx = 0, sy = 0, swiped = false;
+  strip.addEventListener('touchstart', function(e){ sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiped = false; }, {passive:true});
+  strip.addEventListener('touchend', function(e){
+    var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)){ swiped = true; goSmall(dx < 0 ? 1 : -1); }
+  }, {passive:true});
+  strip.addEventListener('click', function(e){
+    if (swiped){ swiped = false; return; }
+    if (e.target.closest('a')) return;
+    var b = strip.getBoundingClientRect();
+    goSmall(e.clientX - b.left < b.width * .3 ? -1 : 1);
+  });
+
   function layer(){
     leaves.forEach(function(l, i){ l.style.zIndex = l.classList.contains('flipped') ? i + 1 : n - i; });
   }
   function update(){
+    if (small.matches){
+      document.getElementById('prev').disabled = at === 0;
+      document.getElementById('next').disabled = at === sheets.length - 1;
+      document.getElementById('where').textContent = at === 0 ? 'The cover' : at === sheets.length - 1 ? 'The end' : at + ' of ' + (sheets.length - 2);
+      return;
+    }
     book.classList.toggle('at-start', cur === 0);
     book.classList.toggle('at-end', cur === n);
     document.getElementById('prev').disabled = cur === 0;
@@ -488,6 +516,7 @@ a{color:inherit}
     document.getElementById('where').textContent = names[cur] || '';
   }
   function go(dir){
+    if (small.matches){ goSmall(dir); return; }
     if (dir > 0 && cur < n){ var l = leaves[cur]; l.style.zIndex = 100; l.classList.add('flipped'); cur++; setTimeout(layer, 600); }
     else if (dir < 0 && cur > 0){ cur--; var l2 = leaves[cur]; l2.style.zIndex = 100; l2.classList.remove('flipped'); setTimeout(layer, 600); }
     update();
@@ -495,7 +524,8 @@ a{color:inherit}
   document.getElementById('next').onclick = function(){ go(1); };
   document.getElementById('prev').onclick = function(){ go(-1); };
   document.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); });
-  layer(); update();
+  if (small.addEventListener) small.addEventListener('change', update);
+  showSheets(); layer(); update();
 })();
 </script>
 </body>
