@@ -100,6 +100,30 @@ a{color:inherit}
 .endpg .btn{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:14px;margin-right:8px;margin-top:6px}
 .endpg .btn.alt{background:var(--ink)}
 
+/* wide photo */
+.wide{left:4%;top:8%;width:90%;height:72%;transform:rotate(-2deg)}
+.wide img{object-position:center 70%}
+/* postcards */
+.postpg{justify-content:center;align-items:center}
+.postcard{position:relative;background:#fffdf7;border:10px solid transparent;border-image:repeating-linear-gradient(45deg,var(--coral) 0 10px,#fff 10px 20px,var(--indigo) 20px 30px,#fff 30px 40px) 10;box-shadow:0 12px 28px rgba(31,42,68,.18)}
+.postcard .pc-hi{display:block;font-family:'Caveat',cursive;color:var(--teal);line-height:1}
+.postcard .pc-city{display:block;font-family:'Fraunces',serif;font-weight:800;letter-spacing:-.02em;line-height:.95;background:linear-gradient(90deg,var(--coral),var(--plum),var(--indigo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.postcard.big{width:88%;padding:9cqw 8cqw;transform:rotate(-2deg)}
+.postcard.big .pc-hi{font-size:clamp(20px,6.5cqw,34px)}
+.postcard.big .pc-city{font-size:clamp(44px,15.5cqw,96px);margin:1cqw 0 5cqw}
+.pc-facts{list-style:none;display:grid;gap:2cqw;font-size:clamp(12px,3.3cqw,16px);border-top:1.5px dashed #cbbfa8;padding-top:4cqw}
+.pc-facts b{color:var(--coral)}
+.pc-note{display:block;margin-top:5cqw;font-family:'Caveat',cursive;font-size:clamp(16px,4.6cqw,24px);color:var(--plum)}
+.pc-stamp{position:absolute;top:5cqw;right:5cqw;width:15cqw;height:18cqw;border:2px dashed var(--indigo);display:grid;place-items:center;text-align:center;font-weight:800;font-size:clamp(9px,2.6cqw,13px);color:var(--indigo);line-height:1.1;background:#eef2fb}
+.postcard.mini{flex:none;margin-top:3cqw;margin-bottom:4cqw;padding:4cqw 6cqw;transform:rotate(-2deg);align-self:flex-start}
+.postcard.mini.alt{transform:rotate(2deg);border-image:repeating-linear-gradient(45deg,var(--mustard) 0 10px,#fff 10px 20px,var(--teal) 20px 30px,#fff 30px 40px) 10}
+.postcard.mini .pc-hi{font-size:clamp(16px,4.6cqw,24px)}
+.postcard.mini .pc-city{font-size:clamp(28px,9cqw,52px)}
+/* more stamps */
+.stamps{grid-template-columns:repeat(3,1fr)!important;gap:2.5cqw!important}
+.stamps .stamp{width:clamp(58px,17cqw,96px)!important;height:clamp(58px,17cqw,96px)!important;font-size:clamp(9px,2.3cqw,13px)!important}
+.stamps .stamp small{font-size:clamp(6px,1.4cqw,8px)!important;letter-spacing:0!important}
+
 /* controls */
 .controls{display:flex;justify-content:center;align-items:center;gap:16px;padding:22px 0 40px}
 .controls button{border:none;background:var(--ink);color:#fff;font:600 14px 'Plus Jakarta Sans',sans-serif;padding:12px 20px;border-radius:999px;cursor:pointer;transition:background .2s}
@@ -232,18 +256,100 @@ a{color:inherit}
 <span class="pg-no">06</span>
 </div>
 
+<!-- 7: India AI Impact Summit text -->
+<div class="pg">
+<div class="stamp" style="--c:var(--plum)">NEW<br>DELHI<small>16–20 FEB 2026</small></div>
+<span class="eyebrow">Trip 04 · New Delhi, India</span>
+<h3 class="trip-title">India AI<br>Impact Summit</h3>
+<p class="role">with the Zoho team</p>
+<div class="body">
+<p>In February I was in New Delhi with the Zoho team for the India AI Impact Summit at Bharat Mandapam, the first global AI summit hosted in the Global South.</p>
+<p>Alongside the summit, the India AI Impact Expo brought together hundreds of exhibitors from around 30 countries, showing AI at work in industry, governance, healthcare, education and more. Representing a home-grown Indian software company on that stage was special.</p>
+</div>
+<p class="pull">home turf, global stage.</p>
+<span class="pg-no">07</span>
+</div>
+
+<!-- 8: India AI Impact Summit photo -->
+<div class="pg">
+<div class="photos">
+<figure class="polaroid wide"><span class="tape plum"></span><img src="images/1797934516040_image.png" alt="Anjana with the Zoho team at the India AI Impact Summit 2026 in New Delhi"><figcaption>team Zoho · Bharat Mandapam ✦</figcaption></figure>
+</div>
+<span class="pg-no">08</span>
+</div>
+
+<!-- 9: ManageEngine UserConf Dubai text -->
+<div class="pg">
+<div class="stamp" style="--c:var(--coral);transform:rotate(-10deg)">DUBAI<small>10–11 FEB 2026</small></div>
+<span class="eyebrow">Trip 05 · Dubai, UAE</span>
+<h3 class="trip-title">ManageEngine<br>UserConf Dubai</h3>
+<p class="role">with the ManageEngine team</p>
+<div class="body">
+<p>Back to Dubai in February for the 13th ManageEngine UserConf, ManageEngine's largest annual gathering of customers in the UAE, held at The Ritz-Carlton, DIFC.</p>
+<p>The theme this year: helping enterprises become AI-driven and autonomous, as companies move from experimenting with AI to running agentic systems at scale. Two days of keynotes and conversations with the customers who use our products every day.</p>
+</div>
+<p class="pull">the best feedback comes from the people who use the product.</p>
+<span class="pg-no">09</span>
+</div>
+
+<!-- 10: UserConf postcard -->
+<div class="pg postpg">
+<div class="postcard big">
+<span class="pc-hi">greetings from</span>
+<span class="pc-city">DUBAI</span>
+<ul class="pc-facts">
+<li><b>13th</b> edition of UserConf</li>
+<li><b>The Ritz-Carlton</b>, DIFC</li>
+<li><b>Theme:</b> the AI-driven, autonomous enterprise</li>
+</ul>
+<span class="pc-note">no photos this time, just good conversations ✦</span>
+<span class="pc-stamp">ME<br>UC</span>
+</div>
+<span class="pg-no">10</span>
+</div>
+
+<!-- 11: Zoholics Mexico -->
+<div class="pg">
+<div class="stamp" style="--c:var(--teal);transform:rotate(10deg)">MONTE<br>RREY<small>04–05 DEC 2025</small></div>
+<span class="eyebrow">Trip 06 · Monterrey, Mexico</span>
+<h3 class="trip-title">Zoholics<br>México</h3>
+<p class="role">with Zoho · Latin America</p>
+<div class="body">
+<p>Zoholics is Zoho's flagship user conference. The 2025 Mexico edition took place in Monterrey at MS Milenium, bringing Zoho customers, partners and teams together for two days of keynotes, product sessions and conversations.</p>
+</div>
+<div class="postcard mini"><span class="pc-hi">¡saludos desde</span><span class="pc-city">Monterrey!</span></div>
+<span class="pg-no">11</span>
+</div>
+
+<!-- 12: Zoholics Colombia -->
+<div class="pg">
+<div class="stamp" style="--c:var(--mustard);transform:rotate(-8deg)">BOGOTÁ<small>01–02 DEC 2025</small></div>
+<span class="eyebrow">Trip 07 · Bogotá, Colombia</span>
+<h3 class="trip-title">Zoholics<br>Colombia</h3>
+<p class="role">two Zoholics, two countries, one week</p>
+<div class="body">
+<p>Just days before Mexico, Zoholics returned to Bogotá at the Ágora Bogotá Convention Center, with five simultaneous tracks on finance, sales, marketing, collaboration and customer service, plus keynotes, hands-on training and demos.</p>
+</div>
+<div class="postcard mini alt"><span class="pc-hi">¡saludos desde</span><span class="pc-city">Bogotá!</span></div>
+<span class="pg-no">12</span>
+</div>
+
 <!-- 5: stamps -->
 <div class="pg">
 <span class="eyebrow">Passport</span>
 <h3 class="trip-title">Stamps<br>collected</h3>
-<p class="role">3 events · 3 cities · 2 countries</p>
+<p class="role">7 events · 6 cities · 5 countries</p>
 <div class="stamps">
 <div class="stamp" style="--c:var(--coral)">DUBAI<small>GITEX · DEC 26</small></div>
 <div class="stamp" style="--c:var(--indigo);transform:rotate(-6deg)">ABU<br>DHABI<small>AI EVERYTHING · OCT 26</small></div>
 <div class="stamp" style="--c:var(--teal);transform:rotate(8deg)">NAIROBI<small>AI EVERYTHING · MAY 26</small></div>
+<div class="stamp" style="--c:var(--plum);transform:rotate(-10deg)">NEW<br>DELHI<small>AI IMPACT · FEB 26</small></div>
+<div class="stamp" style="--c:var(--coral);transform:rotate(5deg)">DUBAI<small>USERCONF · FEB 26</small></div>
+<div class="stamp" style="--c:var(--teal);transform:rotate(-4deg)">MONTE<br>RREY<small>ZOHOLICS · DEC 25</small></div>
+<div class="stamp" style="--c:var(--mustard);transform:rotate(9deg)">BOGOTÁ<small>ZOHOLICS · DEC 25</small></div>
 <div class="stamp next">NEXT<br>STOP<small>COMING SOON</small></div>
 </div>
-<span class="pg-no">07</span>
+<span class="pg-no">13</span>
 </div>
 
 <!-- 6: end -->
@@ -252,7 +358,7 @@ a{color:inherit}
 <h3>Thanks for<br>flipping <em>through.</em></h3>
 <p style="font-size:clamp(13px,3.2cqw,15px);max-width:34ch">More pages get added after every trip. Want to talk about AI, product marketing or an event?</p>
 <div><a class="btn" href="index.html#contact">Say hello</a><a class="btn alt" href="index.html">Back to home</a></div>
-<span class="pg-no">08</span>
+<span class="pg-no">14</span>
 </div>
 
 <!-- 7: back cover -->
@@ -266,7 +372,7 @@ a{color:inherit}
 (function(){
   var pages = Array.prototype.slice.call(document.getElementById('pages').content.children);
   var book = document.getElementById('book'), strip = document.getElementById('strip');
-  var names = ['The cover','Dubai · GITEX','Abu Dhabi · AI Everything','Nairobi · AI Everything','Stamps collected','The back cover'];
+  var names = ['The cover','Dubai · GITEX','Abu Dhabi · AI Everything','Nairobi · AI Everything','New Delhi · AI Impact','Dubai · UserConf','Monterrey & Bogotá','Stamps collected','The back cover'];
   var leaves = [], n = Math.ceil(pages.length / 2), cur = 0;
 
   function face(pg, side){ var f = document.createElement('div'); f.className = 'face ' + side; f.appendChild(pg.cloneNode(true)); return f; }
